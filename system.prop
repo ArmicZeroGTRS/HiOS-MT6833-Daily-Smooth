@@ -1,0 +1,8 @@
+# Optimasi SurfaceFlinger & UI HiOS agar lebih responsif
+debug.sf.latch_unsignaled=1
+persist.sys.scrollingcache=3
+
+# GPU Rendering (Mali-G57 MC2)
+debug.hwui.renderer=skiagl
+debug.sf.hw=1
+debug.egl.hw=1
